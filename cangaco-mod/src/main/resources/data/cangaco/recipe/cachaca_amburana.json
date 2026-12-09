@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "cangaco:cachaca_branca",
+    "minecraft:acacia_planks"
+  ],
+  "result": {
+    "id": "cangaco:cachaca_amburana",
+    "count": 1
+  }
+}

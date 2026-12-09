@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:wheat_seeds"
+  ],
+  "result": {
+    "id": "cangaco:sementes_de_milho",
+    "count": 1
+  }
+}

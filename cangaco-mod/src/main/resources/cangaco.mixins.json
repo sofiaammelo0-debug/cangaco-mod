@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.cangaco.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "NoiseGeneratorSettingsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

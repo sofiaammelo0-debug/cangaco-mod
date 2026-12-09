@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "cangaco",
+  "version": "${version}",
+  "name": "Cangaço",
+  "description": "Itens inspirados no Cangaço do sertão nordestino: facão, chapéu de couro de cangaceiro, plantação de milho e cuscuz.",
+  "authors": [
+    "Seu Nome"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/cangaco/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cangaco.Cangaco"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "cangaco.mixins.json"
+  ]
+}

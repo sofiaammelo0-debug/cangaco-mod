@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "cangaco:cachaca_amburana",
+    "minecraft:barrel"
+  ],
+  "result": {
+    "id": "cangaco:cachaca_envelhecida",
+    "count": 1
+  }
+}

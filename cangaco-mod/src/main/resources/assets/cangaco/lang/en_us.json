@@ -1,0 +1,15 @@
+{
+  "item.cangaco.facao": "Cangaceiro Machete",
+  "item.cangaco.milho": "Corn",
+  "item.cangaco.sementes_de_milho": "Corn Seeds",
+  "item.cangaco.cuscuz": "Cuscuz",
+  "block.cangaco.milharal": "Cornfield",
+  "biome.cangaco.sertao": "Sertão",
+  "generator.cangaco.sertao": "Sertão",
+  "entity.minecraft.pillager": "Cangaceiro",
+  "item.cangaco.arpao": "Cangaceiro Harpoon",
+  "item.cangaco.cachaca_branca": "White Cachaça",
+  "item.cangaco.cachaca_amburana": "Amburana Cachaça",
+  "item.cangaco.cachaca_envelhecida": "Aged Cachaça",
+  "entity.minecraft.vindicator": "Henchman"
+}

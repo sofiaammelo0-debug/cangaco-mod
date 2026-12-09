@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": "cangaco:milho",
+  "result": {
+    "id": "cangaco:cuscuz"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

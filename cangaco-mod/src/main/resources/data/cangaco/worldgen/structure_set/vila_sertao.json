@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "cangaco:cidade_sertao",
+      "weight": 1
+    },
+    {
+      "structure": "cangaco:povoado_sertao",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 34,
+    "separation": 8,
+    "salt": 20481513
+  }
+}

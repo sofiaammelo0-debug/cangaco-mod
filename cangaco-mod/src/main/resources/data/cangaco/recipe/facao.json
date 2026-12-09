@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "L": "minecraft:leather",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    " II",
+    " II",
+    "LS "
+  ],
+  "result": {
+    "id": "cangaco:facao",
+    "count": 1
+  }
+}
